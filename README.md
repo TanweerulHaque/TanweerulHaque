@@ -1,7 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-mobile-dark.svg" />
-    <source media="(max-width: 600px)" srcset="assets/card-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="assets/card-mobile.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg" />
     <img src="assets/card-light.svg" alt="Tanweer's career as a training run. Epoch 1, 2018 to 2022: B.Tech in Electrical and Electronics, BIT Mesra. Epoch 2, 2022 to 2026: ML Engineer, then Senior ML Engineer, Fi Money, working on fraud and AML, acquisitions, video KYC, MLOps, and real-time and batch AI systems. Epoch 3, 2026 to now: MS in Artificial Intelligence, NTU Singapore. RBI Hackathon 1st prize, mentored 100+ developers at hackathons, 260+ LeetCode problems solved. Next: AI agents, AI safety and open-source AI." />
   </picture>

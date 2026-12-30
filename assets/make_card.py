@@ -1,6 +1,6 @@
 """Regenerate the profile terminal card: python assets/make_card.py
 
-Edit the text below, run this script, and commit the four SVG files.
+Edit the text below, run this script, and commit the three SVG files.
 Also update the alt text of the card in README.md.
 """
 
@@ -177,4 +177,6 @@ if __name__ == "__main__":
     here = Path(__file__).parent
     for theme in THEMES:
         (here / f"card-{theme}.svg").write_text(desktop(theme), encoding="utf-8")
-        (here / f"card-mobile-{theme}.svg").write_text(mobile(theme), encoding="utf-8")
+    # One phone card for both themes: if a <source> rule in README.md combines max-width with
+    # prefers-color-scheme, GitHub drops the max-width part and shows the phone card on laptops.
+    (here / "card-mobile.svg").write_text(mobile("dark"), encoding="utf-8")
