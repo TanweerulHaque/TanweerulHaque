@@ -1,85 +1,54 @@
 <p align="center">
-  <a href="https://github.com/TanweerulHaque/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?color=F7F7F7&center=true&vCenter=true&lines=Hi+There%2C+This+is+Tanweer!"></a>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-mobile-dark.svg" />
+    <source media="(max-width: 600px)" srcset="assets/card-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg" />
+    <img src="assets/card-light.svg" alt="Tanweer's career as a training run. Epoch 1, 2018 to 2022: B.Tech in Electrical and Electronics, BIT Mesra. Epoch 2, 2022 to 2026: ML Engineer, then Senior ML Engineer, Fi Money, working on fraud and AML, acquisitions, video KYC, MLOps, and real-time and batch AI systems. Epoch 3, 2026 to now: MS in Artificial Intelligence, NTU Singapore. RBI Hackathon 1st prize, mentored 100+ developers at hackathons, 260+ LeetCode problems solved. Next: AI agents, AI safety and open-source AI." />
+  </picture>
 </p>
-
-<h3 align="center">Machine Learning | Deep Learning | GenAI | Computer Vision | NLP | Data Science</h3>
 
 <p align="center">
-  <b>I am a Senior Machine Learning Engineer and open-source developer with a keen interest in scaling end-to-end MLOps pipelines, Deep Learning, and GenAI applications. I have a strong background in managerial and interpersonal skills, having participated in, hosted, and mentored various technical and cultural events, hackathons, and fests with utmost dedication and sincerity.</b>
+  <a href="https://www.linkedin.com/in/tanweerulhaque/"><img width="71" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/tanweerulhaque"><img width="81" src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://leetcode.com/TanweerulHaque/"><img width="99" src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:tan.haque@gmail.com"><img width="74" src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
+
+At **Fi Money** I built real-time and batch models for fraud and anti-money-laundering, multimodal video KYC fraud detection, and MLOps orchestration on GCP with Airflow. I'm looking to collaborate on open-source **MLOps, GenAI and LLM** projects. Off the keyboard, I play football. ⚽
+
+## Featured projects
+
+| Project | What it is |
+| --- | --- |
+| [**TH (Torch Playground)**](https://github.com/TanweerulHaque/TH) | A GPT implementation in PyTorch whose architecture is defined in JSON, with a web UI. A GPT-2 base model reached perplexity 33 after 12 hours of training on Edu-FineWeb 10B. |
+| [**Levers of Collusion**](https://github.com/TanweerulHaque/levers-of-collusion) | When do LLM agents approve each other's work without evidence? Built on [SALT-NLP/agent-collusion](https://github.com/SALT-NLP/agent-collusion), with a [report](https://github.com/TanweerulHaque/levers-of-collusion/blob/HEAD/reports/report.pdf) for an Apart Research sprint. A paid full-log restore cut unsupported mutual acceptance from 33% to 2–8%. |
+| [**Smart Data Inspector**](https://github.com/TanweerulHaque/smart_data_inspector) | A CLI and web UI that write data-quality reports for CSV, JSON, JSON Lines and Parquet files. |
+| [**Fraud Investigator Twin**](https://github.com/TanweerulHaque/fraud_investigator) | A proof of concept, on mock data, of an agent pipeline that imitates a fraud reviewer, using LangGraph and ChromaDB. |
+
+<details>
+<summary><b>From the archive (2020 – 2021)</b></summary>
+<br>
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**CovXNet**](https://github.com/TanweerulHaque/CovXNetImplementation) | COVID-19 detection from chest X-rays: the CovXNet paper, compared with a ResNet50V2 transfer-learning model. | Keras, TensorFlow |
+| [**Signature Verification**](https://github.com/TanweerulHaque/Signature-Verification) | Offline signature verification experiments on datasets including MCYT, CEDAR and BHSig260. | Keras, TensorFlow |
+| [**OLA Fare Prediction**](https://github.com/TanweerulHaque/OLA-PredictFares) | Fare prediction on about 1M rows. Ranked 2nd on the private leaderboard. | XGBoost |
+
+</details>
+
+## Languages and tools
+
+- **Languages:** Python, C++, SQL, Bash, PySpark
+- **ML and deep learning:** PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM, OpenCV, pandas, NumPy
+- **GenAI:** Hugging Face, LangChain, LangGraph, vLLM, Ollama
+- **Cloud, MLOps and data:** GCP, AWS, Snowflake, Docker, Kubernetes, Airflow, MLflow, FastAPI, Kafka, PostgreSQL, Redis, Elasticsearch
+
+## GitHub activity
 
 <p align="center">
-<br>
-<a href="https://www.linkedin.com/in/tanweerulhaque/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-<a href="https://www.kaggle.com/tanweerulhaque"><img src="https://www.kaggle.com/static/images/site-logo.png" alt="Kaggle" width="80" height="25"/></a>&nbsp;
-<a href="mailto:tan.haque@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanweerulHaque&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanweerulHaque&theme=github" alt="Tanweer's GitHub contributions over the last year" />
+  </picture>
 </p>
-
-<br>
-
-<img align="right" height="175" alt="Coding GIF" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" />
-
-- 👯 I’m looking to collaborate on Open Source **MLOps, GenAI, and LLM** projects
-- 🥅 **2026 Goals:** Build highly scalable real-time ML systems and contribute to community-driven AI frameworks
-- 💬 Ask me about anything, I am happy to help 😄
-- 📬 How to reach me: Hit me up on any of the social links above
-- ⚡ Fun fact: I love playing Football
-
-<br>
-
-### <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30">&nbsp;***Languages & Tools*** **Languages** <br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" />
-<br><br>
-
-**Machine Learning & Data Science** <br>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-1798e4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LightGBM-ffdb00?style=for-the-badge" />
-<br><br>
-
-**Deep Learning & GenAI** <br>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
-<br><br>
-
-**Cloud & MLOps** <br>
-<img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white" />
-<br><br>
-
-**Backend & Data Engineering** <br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" />
-<img src="https://img.shields.io/badge/ElasticSearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" />
-
-<br><br>
-
-![Tanweer's GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=TanweerulHaque&theme=react-dark)
-
-<br>
-
-![Tanweer's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanweerulHaque&count_private=true&theme=highcontrast)
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanweerulHaque&layout=compact&theme=highcontrast"> 
-
-<br>
-
-## ❤ Views
-<a href="https://github.com/TanweerulHaque/github-profile-views-counter">
-  <img src="https://komarev.com/ghpvc/?username=TanweerulHaque" alt="Profile Views">
-</a>
